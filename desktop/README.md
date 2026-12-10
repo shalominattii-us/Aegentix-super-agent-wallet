@@ -12,7 +12,7 @@ A lightweight, dark-acrylic desktop assistant overlay inspired by Cortana and Sp
 - **Audio Voice Talk-Back (TTS)**: Native browser / OS speech synthesis speaks operational status aloud.
 - **Quick Action Chips**:
   - `System Health`: Queries local kernel, 29 exchange streams, and ledger height.
-  - `WMON Price`: Queries Volume-Weighted Median Price ($1.482) across the 29-exchange mesh.
+  - `WMON Price`: Shows the simulated WMON benchmark value ($1.482, a fixed demo/placeholder value, not a live market price or feed).
   - `Clusters`: Inspects multi-cloud AWS, Azure, and Edge K3s status.
 - **Dual Launch Modes**:
   1. **Electron Native HUD**: Frameless, transparent floating window with global hotkey (`Ctrl+Shift+Space`).
